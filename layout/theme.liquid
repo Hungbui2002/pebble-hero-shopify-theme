@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="{{ request.locale.iso_code }}">
   <head>
+<!-- ECOMBE-HELPER --> 
+{%- render 'ecombe-helper' -%}
+<!-- END ECOMBE-HELPER -->
+<!-- ECOMBE-V2-HEADER --> 
+{%- render 'ecombe-header' -%}
+<!-- END ECOMBE-V2-HEADER -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="canonical" href="{{ canonical_url }}">
@@ -48,4 +54,7 @@
     <script defer src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
     <script defer src="{{ 'kito-swiper.js' | asset_url }}"></script>
   </body>
+<!-- ECOMBE-V2-FOOTER --> 
+{%- render 'ecombe-footer' -%}
+<!-- END ECOMBE-V2-FOOTER -->
 </html>
