@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="{{ request.locale.iso_code }}">
   <head>
+ {%- render 'layouthub_header' -%}
 <!-- ECOMBE-HELPER --> 
 {%- render 'ecombe-helper' -%}
 <!-- END ECOMBE-HELPER -->
@@ -49,11 +50,12 @@
     <a class="helix-skip-link" href="#MainContent">{{ 'general.accessibility.skip_to_content' | t }}</a>
     {% sections 'header-group' %}
     <main id="MainContent" tabindex="-1">
-      {{ content_for_layout }}
+      <!--LayoutHub-Workspace-Start-->{{ content_for_layout }}<!--LayoutHub-Workspace-End-->
     </main>
     <script defer src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
     <script defer src="{{ 'kito-swiper.js' | asset_url }}"></script>
-  </body>
+  {%- render 'layouthub_footer' -%} 
+ </body>
 <!-- ECOMBE-V2-FOOTER --> 
 {%- render 'ecombe-footer' -%}
 <!-- END ECOMBE-V2-FOOTER -->
